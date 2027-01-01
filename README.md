@@ -56,3 +56,7 @@ Lightweight Local UAV Agent Prototype
 不得作为实际无人机飞行安全标准。
 
 本项目不是 AerialClaw 的完整复现。
+
+## 学生学习与部署指南
+
+详细安装步骤、实验内容及拓展练习，请查看 [LEARNING_GUIDE.md](LEARNING_GUIDE.md)。
